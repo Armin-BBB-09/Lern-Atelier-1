@@ -158,9 +158,10 @@ Ich habe produktiv und konzentriert gearbeitet, ich bin stolz was ich heute erre
 ### Planung 04.21.2026
 
 
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] Modul 162 Auftrag 1755 fertig arbeiten 
+- [ ] Modul 162 Auftrag 6961 fertig arbeiten
+- [ ] Modul 162 Auftrag 6946 fertig arbeiten
+- [ ] Eigene Projekt arbeiten(muss schauen wo ich bin)
 
 
 
