@@ -155,7 +155,7 @@ Ich habe produktiv und konzentriert gearbeitet, ich bin stolz was ich heute erre
 
 
 
-### Planung 04.21.2026
+### Planung 04.12.2026
 
 
 - [X] Modul 162 Auftrag 1755 fertig arbeiten 
@@ -167,6 +167,21 @@ Ich habe produktiv und konzentriert gearbeitet, ich bin stolz was ich heute erre
 
 #### Tagesreflexion
 Ich habe sehr produktiv und konzentiert gearbeitet das ich meine Ziel für heute erreicht habe.
+
+
+
+### Planung 11.12.2026
+
+
+- [ ] Modul 117 Handlungsziel 1 fertig arbeiten(eine Aufgabe)
+- [ ] Eigene Projekt schauen ob ich genug weit komme.
+- [ ] Portfolio schauen vielleicht schon am bisschen Anfangen.
+      
+
+
+
+#### Tagesreflexion
+
 
 
 ## Lernperiode Reflexion
